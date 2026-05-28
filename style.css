@@ -1,0 +1,216 @@
+
+/* =========================================
+   MATERIAL 3 EXPRESSIVE BASE VARIABLES
+   ========================================= */
+:root {
+    /* Colors */
+    --md-sys-color-background: #FDFBFF;
+    --md-sys-color-on-background: #1A1B1E;
+    --md-sys-color-surface: #FDFBFF;
+    --md-sys-color-surface-container: #F3EDF7; 
+    --md-sys-color-primary: #6750A4; 
+    
+    /* Typography & Spacing */
+    --md-sys-shape-corner-large: 16px;
+    --md-sys-shape-corner-extra-large: 28px;
+    
+    /* Shadows & Depth */
+    --md-sys-elevation-1: 0px 1px 3px 1px rgba(0, 0, 0, 0.15), 0px 1px 2px 0px rgba(0, 0, 0, 0.30);
+    --md-sys-elevation-3: 0px 4px 8px 3px rgba(0, 0, 0, 0.15), 0px 1px 3px 0px rgba(0, 0, 0, 0.30);
+
+    /* Motion */
+    --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0.0, 0.0, 1.0);
+    --md-sys-motion-duration-medium: 300ms;
+}
+
+/* =========================================
+   CSS RESET
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-background);
+    padding: 24px; 
+}
+
+
+#input {
+    /* 🔓 STRIP THE BROWSER LOCK */
+    appearance: none;
+    -webkit-appearance: none;
+
+    /* Base Styles */
+    border: none;
+    outline: none;
+    border-radius: var(--md-sys-shape-corner-extra-large);
+    padding: 16px 32px;
+    background-color: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-background);
+
+    /* 🕳️ Resting Depth */
+    box-shadow: var(--md-sys-elevation-1);
+
+    /* ⚙️ Animation Engine */
+    transition: all var(--md-sys-motion-duration-medium) var(--md-sys-motion-easing-emphasized);
+}
+
+/* 🎈 The Elastic Pop Hover State */
+#input:hover {
+    transform: scale(1.02); /* Expands slightly */
+    box-shadow: var(--md-sys-elevation-3); /* Shadow gets deeper */
+}
+
+/* 🎯 When the user clicks to type */
+#input:focus {
+    transform: scale(1.0); /* Snaps back down */
+    outline: 2px solid var(--md-sys-color-primary); /* Purple focus ring */
+}
+.card-container {
+     display: flex;
+     gap: 20px;
+     overflow-x: auto;
+     padding: 24px 16px;
+     scroll-snap-type: x mandatory;
+     
+}
+
+.subject-card {
+     background-color: var(--md-sys-color-surface);
+     border-radius: var(--md-sys-shape-corner-large);
+     padding: 24px;
+     box-shadow: var(--md-sys-elevation-1);
+     min-width: 280px;
+     scroll-snap-align: center;
+     display: flex;
+     flex-direction: column;
+     gap: 16px;
+     
+}
+
+.subject-card img {
+     width: 100%;
+     height: 130px;
+     object-fit: cover;
+     border-radius: var(--md-sys-shape-corner-large);
+     opacity: 0.7;
+     transform: scale(0.95);
+     transition: all 0.3s ease;
+     
+     
+}
+
+.card-container {
+     scroll-behavior: smooth;
+     
+}
+
+.subject-card: focus-within, subject-card; active {
+     opacity: 1;
+     transform: scale(1);
+     box-shadow: var(--md-sys-elevation-3)
+}
+
+#input {
+     width: 100%;
+     max-width: 600px;
+     
+}
+
+.action-button {
+     background-color: var(--md-sys-color-primary);
+     color: var(--md-sys-color-background);
+     padding: 12px 24px;
+     border-radius: 100px;
+     text-align: center;
+     font-size: 16px;
+     font-weight: bold;
+     margin-top: auto;
+     transition: all 0.2s ease;
+     
+}
+
+.action-button:active {
+     transform: scale(0.95);
+     
+}
+
+.subject-card p {
+     min-height: 80px;
+     line-height: 1.5;
+     opacity: 0.8;
+     margin-bottom: 0;
+     
+}
+
+.subject-card h2 {
+     margin-top: 0;
+     margin-bottom: 8px;
+     font-size: 22px;
+     letter-spacing: -0.5px;
+
+     
+
+}
+
+.hero-title {
+ font-size: 36px;
+     font-weight: 900;
+ line-height: 1.2;
+ margin: 0;
+     background: linear-gradient(90deg, var(--md-sys-color-primary),#8C9EFF);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     filter: drop-shadow(0px 4px 10px rgba(103, 80, 164, 0.3));
+     
+     
+     
+}
+
+.hero-section {
+     text-align: center;
+     display: flex;
+     flex-direction: column;
+     gap: 12px;
+     padding: 60px 16px 40px 16px;
+     
+     
+}
+
+.study-subjects {
+     font-size: 22px;
+     font-weight: 700;
+     opacity: 0.8;
+     margin-top: 40px;
+     margin-bottom: 12px;
+     margin-left: 16px;
+     color: white;
+     background-color: rgb(126,231,245);
+     padding: 12px 24px;
+     border-radius: 108px;
+     
+}
+
+.hero-section {
+     font-size: 13px;
+     font-weight: 180px;
+     opacity: 0.7;
+     align-content: center;
+     color: #f23f98;
+     padding: 12px 24px;
+     
+     
+}
+
+.outro {
+     color: #49ecae;
+     background-color: black;
+     padding: 12px 24px;
+     border-radius: 60px;
+     margin-top: 108px;
+}
